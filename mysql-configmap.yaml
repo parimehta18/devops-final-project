@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mysql-config
+data:
+  MYSQL_DATABASE: myappdb
+  MYSQL_USER: myappuser
+  MYSQL_PASSWORD: Pari#App2026
+  MYSQL_ROOT_PASSWORD: Pari#Root2026
