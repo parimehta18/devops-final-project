@@ -1,3 +1,6 @@
+// Task 5: checkout -> build JAR -> push to Nexus
+// Jenkins setup needed: Global Tool Config -> Maven named "maven-3";
+// Credentials -> Username/password with ID "nexus-credentials".
 pipeline {
   agent any
   tools { maven 'maven-3' }

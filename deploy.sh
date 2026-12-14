@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Task 10: check manifests, start Minikube, deploy everything
 set -euo pipefail
 cd "$(dirname "$0")"
 
